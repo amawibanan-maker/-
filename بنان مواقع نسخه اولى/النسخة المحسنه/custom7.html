@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحزم المخصصة - لوفينغ هومز</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            direction: rtl;
+            background-color: #fdfaf5;
+            color: #4a4a4a;
+            /* لضمان توزيع المساحة بين المحتوى والفوتر */
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        header {
+            background-color: #5d4037;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            position: relative;
+        }
+        
+        header h1 {
+            margin: 0;
+            font-size: 20px;
+        }
+        
+        header p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            background-color: #795548;
+            padding: 8px 0;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 6px 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #6d4c41;
+        }
+        /* تعديل الحاوية لتسمح للفوتر بالبقاء بالأسفل */
+        
+        .content-wrapper {
+            flex: 1;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 20px auto 40px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+        
+        .custom-info {
+            background: #fff8e1;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px dashed #ffb300;
+            margin-bottom: 20px;
+        }
+        
+        .audio-controls {
+            margin: 20px 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .btn-play {
+            background-color: #795548;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .btn-stop {
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .call-btn {
+            display: inline-block;
+            background-color: #8d6e63;
+            color: white;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        /* تثبيت الفوتر بشكل نهائي */
+        
+        footer {
+            background-color: #3e2723;
+            color: #d7ccc8;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 12px;
+            width: 100%;
+            margin-top: auto;
+            /* يدفعه للأسفل */
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+        
+        .social-icons a {
+            color: #fff;
+            font-size: 24px;
+            transition: 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: #ffb300;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <audio id="bgMusic" src="mp3.mp3" preload="auto" loop></audio>
+
+    <header>
+        <h1>لوفينغ هومز (Loving Homes)</h1>
+        <p>المكان الأمثل لراحة وصحة حيوانك الأليف</p>
+        <img src="شعاري.png" alt="شعار" style="width: 70px; position:absolute; right:20px; top:5px;">
+    </header>
+
+    <nav>
+        <a href="index1.html">الصفحة الرئيسية</a>
+        <a href="rooms2.html">الغرف والمرافق الداخلية</a>
+        <a href="spa3.html">صالة الحلاقة والمنتجع</a>
+        <a href="vet4.html">الخدمات البيطرية والتوصيل</a>
+        <a href="fields5.html">المراعي والأنشطة الخارجية</a>
+        <a href="packages6.html">الحزم المقدمة</a>
+        <a href="custom7.html">الحزم المخصصة</a>
+        <a href="contact8.html">الاتصال والمساعدة</a>
+        <a href="Booking.html">الحجز</a>
+
+    </nav>
+
+
+    <div class="content-wrapper">
+        <div class="services-intro" style="text-align: center; margin: 20px auto; padding: 20px; background-color: #fffbf0; border-radius: 15px; border: 1px solid #e0d5c1; max-width: 800px;">
+            <i class="fas fa-paws" style="font-size: 30px; color: #8d6e63;"></i>
+            <h2 style="color: #5d4037;">رعاية تفوق التوقعات</h2>
+            <p>بيئة متكاملة تجمع بين الخبرة الطبية واللمسة الحانية لأليفك.</p>
+        </div>
+
+        <main class="container">
+            <h2>هل تحتاج إلى حزمة خاصة؟</h2>
+            <div class="custom-info" id="textToRead">
+                <p>نحن نصمم الحزم بناءً على احتياجات أليفك الخاصة، سواء كانت إقامة طويلة أو نظاماً غذائياً معيناً.</p>
+            </div>
+
+            <div class="audio-controls">
+                <button class="btn-play" onclick="startReading()">
+                    <i class="fas fa-play"></i> قراءة الوصف
+                </button>
+                <button class="btn-stop" onclick="stopReading()">
+                    <i class="fas fa-stop"></i> إيقاف
+                </button>
+            </div>
+
+            <a href="contact8.html" class="call-btn">تواصل معنا لتصميم حزمتك</a>
+        </main>
+    </div>
+
+    <footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>© 2026 لوفينغ هومز - جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script>
+        const music = document.getElementById("bgMusic");
+
+        // تشغيل تلقائي ذكي
+        function attemptAutoplay() {
+            music.volume = 0.2;
+            music.play().catch(() => {
+                // إذا منع المتصفح التشغيل، ننتظر أول نقرة
+                document.addEventListener('click', () => {
+                    music.play();
+                }, {
+                    once: true
+                });
+            });
+        }
+
+        window.addEventListener('load', attemptAutoplay);
+
+        function startReading() {
+            window.speechSynthesis.cancel();
+            let text = document.getElementById("textToRead").innerText;
+            let speech = new SpeechSynthesisUtterance(text);
+            speech.lang = "ar-SA";
+
+            speech.onstart = () => {
+                music.volume = 0.05;
+            };
+            speech.onend = () => {
+                music.volume = 0.2;
+            };
+
+            window.speechSynthesis.speak(speech);
+        }
+
+        function stopReading() {
+            window.speechSynthesis.cancel();
+            music.pause();
+        }
+    </script>
+</body>
+
+</html>

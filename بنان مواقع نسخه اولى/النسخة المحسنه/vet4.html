@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخدمات البيطرية والتوصيل - لوفينغ هومز</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            direction: rtl;
+            background-color: #fdfaf5;
+            color: #4a4a4a;
+            /* لضمان بقاء الفوتر في الأسفل */
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        header {
+            background-color: #5d4037;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            position: relative;
+        }
+        
+        header h1 {
+            margin: 0;
+            font-size: 20px;
+        }
+        
+        header p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            background-color: #795548;
+            padding: 8px 0;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 6px 10px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #6d4c41;
+        }
+        
+        .container {
+            max-width: 850px;
+            margin: 20px auto 40px auto;
+            padding: 15px;
+            background: #fff;
+            border-radius: 10px;
+            text-align: center;
+            flex: 1;
+            /* دفع الفوتر للأسفل */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+        
+        h2 {
+            color: #5d4037;
+            text-align: center;
+            font-size: 20px;
+            border-bottom: 2px solid #f1ece7;
+            padding-bottom: 10px;
+        }
+        /* أزرار التحكم في الصوت */
+        
+        .audio-controls {
+            margin: 20px 0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .btn-play {
+            background-color: #795548;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .btn-stop {
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .service-box {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+            text-align: right;
+        }
+        
+        .vet-card {
+            flex: 1;
+            min-width: 300px;
+            background: #fffbf0;
+            padding: 20px;
+            border-radius: 8px;
+            border-right: 4px solid #8d6e63;
+        }
+        
+        .vet-card h3 {
+            color: #5d4037;
+            font-size: 17px;
+            margin-top: 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .vet-card p {
+            font-size: 13px;
+            color: #6d4c41;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #2e7d32;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        /* الفوتر المحسن */
+        
+        footer {
+            background-color: #3e2723;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 14px;
+            width: 100%;
+            margin-top: auto;
+        }
+        
+        .footer-icons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 10px;
+        }
+        
+        .footer-icons a {
+            color: #fff;
+            font-size: 28px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        
+        .footer-icons a:hover {
+            color: #ffb300;
+        }
+    </style>
+</head>
+
+<body>
+
+    <audio id="bgMusic" src="mp3.mp3" loop></audio>
+
+    <header>
+        <h1>لوفينغ هومز (Loving Homes)</h1>
+        <p>المكان الأمثل لراحة وصحة حيوانك الاليف</p>
+
+        <img src="شعاري.png" alt="شعار الموقع" style="width:80px; position:absolute; right:20px; top:5px;">
+
+        <div style="margin-top: 10px;">
+            <button onclick="document.body.style.zoom='200%'">200% تكبير</button>
+            <button onclick="document.body.style.zoom='150%'">150% تكبير</button>
+            <button onclick="document.body.style.zoom='100%'">100% تكبير</button>
+        </div>
+
+    </header>
+
+   <nav>
+        <a href="index1.html">الصفحة الرئيسية</a>
+        <a href="rooms2.html">الغرف والمرافق الداخلية</a>
+        <a href="spa3.html">صالة الحلاقة والمنتجع</a>
+        <a href="vet4.html">الخدمات البيطرية والتوصيل</a>
+        <a href="fields5.html">المراعي والأنشطة الخارجية</a>
+        <a href="packages6.html">الحزم المقدمة</a>
+        <a href="custom7.html">الحزم المخصصة</a>
+        <a href="contact8.html">الاتصال والمساعدة</a>
+        <a href="Booking.html">الحجز</a>
+
+    </nav>
+
+
+    <main class="container">
+
+        <h2 id="mainTitle">الخدمات الطبية واللوجستية</h2>
+
+        <div class="audio-controls">
+            <button class="btn-play" onclick="startReading()">
+                <i class="fas fa-play"></i> استمع للخدمات والموسيقى
+            </button>
+            <button class="btn-stop" onclick="stopReading()">
+                <i class="fas fa-stop"></i> إيقاف مؤقت
+            </button>
+        </div>
+
+        <div class="service-box" id="contentToRead">
+
+            <div class="vet-card">
+                <span class="status-badge">متاح الآن 24/7</span>
+                <h3><i class="fas fa-hand-holding-medical"></i> الرعاية البيطرية</h3>
+                <p>نوفر فريقاً طبياً متخصصاً متواجد على مدار الساعة للتعامل مع أي حالات طارئة أو فحوصات دورية لضمان سلامة كلبكم خلال فترة إقامته.</p>
+                <p><b>تشمل الخدمة:</b> الفحص العام، متابعة الأدوية، والإسعافات الأولية.</p>
+            </div>
+
+            <div class="vet-card">
+                <span class="status-badge">خدمة VIP</span>
+                <h3><i class="fas fa-car-side"></i> خدمة التوصيل (Pet Taxi)</h3>
+                <p>نوفر خدمة نقل آمنة ومريحة من باب منزلك إلى مقرنا والعكس باستخدام سيارات مجهزة بنظام تكييف ومساحات مريحة للكلاب.</p>
+                <p><b>المناطق:</b> نغطي كافة أنحاء المدينة بجدول زمني دقيق.</p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-icons">
+            <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/962000000000" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>© 2026 جميع الحقوق محفوظة - لوفينغ هومز</p>
+    </footer>
+
+    <script>
+        let music = document.getElementById("bgMusic");
+
+        // محاولة تشغيل الموسيقى عند أول تفاعل للمستخدم
+        window.addEventListener('click', function() {
+            if (music.paused) {
+                music.volume = 0.2;
+                music.play().catch(e => console.log("التشغيل بانتظار التفاعل"));
+            }
+        }, {
+            once: true
+        });
+
+        function startReading() {
+            window.speechSynthesis.cancel();
+
+            let title = document.getElementById("mainTitle").innerText;
+            let content = document.getElementById("contentToRead").innerText;
+            let fullText = title + ". " + content;
+
+            let speech = new SpeechSynthesisUtterance(fullText);
+            speech.lang = "ar-SA";
+            speech.rate = 0.9;
+
+            speech.onstart = function() {
+                music.volume = 0.1; // خفض الموسيقى أثناء القراءة
+                music.play();
+            };
+
+            speech.onend = function() {
+                music.volume = 0.2; // إعادة مستوى الصوت بعد الانتهاء
+            };
+
+            window.speechSynthesis.speak(speech);
+        }
+
+        function stopReading() {
+            window.speechSynthesis.cancel();
+            music.pause();
+        }
+    </script>
+
+</body>
+
+</html>

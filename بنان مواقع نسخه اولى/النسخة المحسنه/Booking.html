@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نموذج حجز الحيوانات الأليفة - لوفينغ هومز</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            direction: rtl;
+            background-color: #fdfaf5;
+            color: #4a4a4a;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* الهيدر */
+        header {
+            background-color: #5d4037;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        header p {
+            margin: 5px 0 0 0;
+            font-size: 14px;
+        }
+
+        header img {
+            width: 80px;
+            position: absolute;
+            right: 20px;
+            top: 10px;
+        }
+
+        /* شريط التنقل */
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            background-color: #795548;
+            padding: 8px 0;
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 6px 10px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #6d4c41;
+        }
+
+        /* محتوى الصفحة */
+        .content-wrapper {
+            flex: 1;
+            padding: 20px;
+        }
+
+        /* نموذج الحجز */
+        .booking-form {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        .booking-form h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .booking-form label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .booking-form input,
+        .booking-form select,
+        .booking-form textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+
+        .booking-form textarea {
+            resize: vertical;
+        }
+
+        .booking-form button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            font-size: 18px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .booking-form button:hover {
+            background-color: #45a049;
+        }
+
+        /* الفوتر */
+        footer {
+            background-color: #5d4037;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: auto;
+        }
+
+        .footer-icons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 10px;
+        }
+
+        .footer-icons a {
+            color: white;
+            font-size: 28px;
+            transition: 0.3s;
+        }
+
+        .footer-icons a:hover {
+            transform: translateY(-3px);
+            color: #d7ccc8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- الهيدر -->
+    <header>
+        <img src="شعاري.png" alt="شعار الموقع">
+        <h1>لوفينغ هومز (Loving Homes)</h1>
+        <p>المكان الأمثل لراحة وصحة حيوانك الأليف</p>
+    </header>
+
+    <!-- شريط التنقل -->
+    <nav>
+        <a href="index1.html">الصفحة الرئيسية</a>
+        <a href="rooms2.html">الغرف والمرافق الداخلية</a>
+        <a href="spa3.html">صالة الحلاقة والمنتجع</a>
+        <a href="vet4.html">الخدمات البيطرية والتوصيل</a>
+        <a href="fields5.html">المراعي والأنشطة الخارجية</a>
+        <a href="packages6.html">الحزم المقدمة</a>
+        <a href="custom7.html">الحزم المخصصة</a>
+        <a href="contact8.html">الاتصال والمساعدة</a>
+        <a href="Booking.html">الحجز</a>
+
+    </nav>
+
+    <!-- محتوى الحجز -->
+    <div class="content-wrapper">
+        <form class="booking-form">
+            <h2>نموذج حجز الحيوانات الأليفة</h2>
+
+            <!-- الاسم -->
+            <label for="name">الاسم</label>
+            <input type="text" id="name" name="name" placeholder="ادخل اسمك" required>
+
+            <!-- رقم الهاتف -->
+            <label for="phone">رقم الهاتف</label>
+            <input type="tel" id="phone" name="phone" placeholder="ادخل رقم الهاتف" required>
+
+            <!-- الغرف والمرافق -->
+            <label for="rooms">الغرف والمرافق</label>
+            <select id="rooms" name="rooms" required>
+                <option value="">اختر...</option>
+                <option value="غرف الإقامة الفاخرة">غرف الإقامة الفاخرة</option>
+                <option value="حظيرة اللعب الداخلية">حظيرة اللعب الداخلية</option>
+            </select>
+
+            <!-- العناية -->
+            <label for="care">العناية</label>
+            <select id="care" name="care" required>
+                <option value="">اختر...</option>
+                <option value="خدمات العناية والجمال (Spa)">خدمات العناية والجمال (Spa)</option>
+                <option value="جلسات التنظيف العميق">جلسات التنظيف العميق</option>
+                <option value="منطقة الاسترخاء">منطقة الاسترخاء</option>
+            </select>
+
+            <!-- الخدمات البيطرية -->
+            <label for="vet">الخدمات البيطرية</label>
+            <select id="vet" name="vet" required>
+                <option value="">اختر...</option>
+                <option value="الفحص العام">الفحص العام</option>
+                <option value="متابعة الأدوية">متابعة الأدوية</option>
+                <option value="الإسعافات الأولية">الإسعافات الأولية</option>
+            </select>
+
+            <!-- المراعي الخارجية -->
+            <label for="outdoor">المراعي الخارجية</label>
+            <select id="outdoor" name="outdoor" required>
+                <option value="">اختر...</option>
+                <option value="التمشية في الغابات">التمشية في الغابات</option>
+                <option value="مسار الرشاقة (Agility)">مسار الرشاقة (Agility)</option>
+                <option value="مساحة العشب الخاصة">مساحة العشب الخاصة</option>
+            </select>
+
+            <!-- الحزم -->
+            <label for="package">الحزم</label>
+            <select id="package" name="package" required>
+                <option value="">اختر...</option>
+                <option value="الحزمة الكلاسيكية">الحزمة الكلاسيكية</option>
+                <option value="الحزمة المميزة (VIP)">الحزمة المميزة (VIP)</option>
+                <option value="الحزمة المخصصة">الحزمة المخصصة</option>
+            </select>
+
+            <!-- الحزمة المخصصة -->
+            <label for="customPackage">إدخال الخصوصية للحزمة المخصصة</label>
+            <textarea id="customPackage" name="customPackage" rows="3"
+                placeholder="ادخل التفاصيل أو الخصوصية هنا..."></textarea>
+
+            <button type="submit">إرسال الحجز</button>
+        </form>
+    </div>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="footer-icons">
+            <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/962000000000" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>© 2026 جميع الحقوق محفوظة - لوفينغ هومز</p>
+    </footer>
+
+</body>
+</html>

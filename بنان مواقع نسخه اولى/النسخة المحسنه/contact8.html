@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احجز الآن - لوفينغ هومز</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+         :root {
+            --primary-color: #5d4037;
+            --secondary-color: #795548;
+            --accent-color: #25d366;
+            --bg-color: #fdfaf5;
+            --white: #ffffff;
+        }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            direction: rtl;
+            background-color: var(--bg-color);
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        /* الهيدر المحسن */
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+        
+        header h1 {
+            margin: 0;
+            font-size: 22px;
+            letter-spacing: 1px;
+        }
+        
+        header p {
+            margin: 5px 0 0;
+            font-size: 13px;
+            opacity: 0.9;
+        }
+        
+        header img {
+            width: 70px;
+            position: absolute;
+            right: 25px;
+            top: 10px;
+            filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.3));
+        }
+        /* الملاحة */
+        
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 5px;
+            background-color: var(--secondary-color);
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            transition: 0.3s;
+            font-size: 13px;
+        }
+        
+        nav a:hover,
+        nav a.active {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+        /* حاوية الحجز الاحترافية */
+        
+        .booking-container {
+            max-width: 550px;
+            margin: 40px auto;
+            padding: 30px;
+            background: var(--white);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-top: 5px solid var(--primary-color);
+        }
+        
+        .booking-header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        
+        .booking-header i {
+            font-size: 40px;
+            color: var(--secondary-color);
+            margin-bottom: 10px;
+        }
+        
+        .booking-header h2 {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 24px;
+        }
+        /* تنسيق الحقول */
+        
+        .input-group {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+        
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary-color);
+            font-size: 14px;
+        }
+        
+        .input-group input,
+        .input-group select,
+        .input-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #eee;
+            border-radius: 12px;
+            font-family: inherit;
+            transition: 0.3s;
+            box-sizing: border-box;
+            background-color: #fafafa;
+        }
+        
+        .input-group input:focus,
+        .input-group select:focus,
+        .input-group textarea:focus {
+            border-color: var(--secondary-color);
+            outline: none;
+            background-color: #fff;
+            box-shadow: 0 0 8px rgba(121, 85, 72, 0.1);
+        }
+        /* زر الحجز المضيء */
+        
+        .btn-book {
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 12px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            transition: 0.4s;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+            margin-top: 10px;
+        }
+        
+        .btn-book:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+            filter: brightness(1.1);
+        }
+        
+        .btn-book:active {
+            transform: translateY(0);
+        }
+        /* الفوتر */
+        
+        footer {
+            background-color: #3e2723;
+            color: #d7ccc8;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: auto;
+        }
+        
+        .social-links {
+            margin-bottom: 15px;
+        }
+        
+        .social-links a {
+            color: white;
+            font-size: 22px;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+    </style>
+</head>
+
+<body>
+
+    <audio id="bgMusic" src="mp3.mp3" loop></audio>
+
+    <header>
+        <img src="شعاري.png" alt="Logo">
+        <h1>لوفينغ هومز (Loving Homes)</h1>
+        <p>نعتني بهم كأنهم في منزلهم تماماً</p>
+    </header>
+
+    <nav>
+        <a href="index1.html">الصفحة الرئيسية</a>
+        <a href="rooms2.html">الغرف والمرافق الداخلية</a>
+        <a href="spa3.html">صالة الحلاقة والمنتجع</a>
+        <a href="vet4.html">الخدمات البيطرية والتوصيل</a>
+        <a href="fields5.html">المراعي والأنشطة الخارجية</a>
+        <a href="packages6.html">الحزم المقدمة</a>
+        <a href="custom7.html">الحزم المخصصة</a>
+        <a href="contact8.html">الاتصال والمساعدة</a>
+        <a href="Booking.html">الحجز</a>
+
+    </nav>
+
+    <main>
+        <div class="booking-container">
+            <div class="booking-header">
+                <i class="fas fa-paw"></i>
+                <h2>طلب حجز إقامة</h2>
+                <p style="color: #777; font-size: 14px;">املأ البيانات وسيتم تحويلك مباشرة للواتساب</p>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-signature"></i> اسم الأليف</label>
+                <input type="text" id="petName" placeholder="مثال: ريكس، لوسي...">
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-concierge-bell"></i> الحزمة المطلوبة</label>
+                <select id="package">
+                    <option value="الحزمة الكلاسيكية">الحزمة الكلاسيكية (إقامة مع مشي)</option>
+                    <option value="الحزمة المميزة VIP">الحزمة المميزة VIP (دلال كامل)</option>
+                    <option value="حزمة اليوم الواحد">حزمة اليوم الواحد (رعاية نهارية)</option>
+                    <option value="خدمة السبا والمنتجع">خدمة السبا والمنتجع فقط</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-calendar-alt"></i> تاريخ الحجز المتوقع</label>
+                <input type="date" id="bookDate">
+            </div>
+
+            <div class="input-group">
+                <label><i class="fas fa-comment-dots"></i> ملاحظات خاصة</label>
+                <textarea id="notes" rows="3" placeholder="هل يحتاج أليفك لرعاية طبية خاصة أو طعام معين؟"></textarea>
+            </div>
+
+            <button class="btn-book" onclick="executeBooking()">
+                <i class="fab fa-whatsapp"></i> احجز الآن
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p>© 2026 لوفينغ هومز | جميع الحقوق محفوظة</p>
+    </footer>
+
+    <script>
+        function executeBooking() {
+            const petName = document.getElementById('petName').value;
+            const packageSelected = document.getElementById('package').value;
+            const date = document.getElementById('bookDate').value;
+            const notes = document.getElementById('notes').value;
+
+            if (!petName) {
+                alert("لطفاً، أدخل اسم الأليف لإتمام الحجز");
+                return;
+            }
+
+            const myNumber = "962000000000"; // ضع رقمك هنا
+
+            // صياغة الرسالة بشكل احترافي جداً
+            const message = `*طلب حجز جديد - لوفينغ هومز*%0A` +
+                `------------------------------%0A` +
+                `🐶 *اسم الأليف:* ${petName}%0A` +
+                `📦 *الحزمة:* ${packageSelected}%0A` +
+                `📅 *التاريخ:* ${date}%0A` +
+                `📝 *ملاحظات:* ${notes || 'لا يوجد'}%0A` +
+                `------------------------------%0A` +
+                `يرجى تأكيد الحجز وتزويدي بالتفاصيل.`;
+
+            const whatsappURL = `https://wa.me/${myNumber}?text=${message}`;
+            window.open(whatsappURL, '_blank');
+        }
+
+        // تشغيل الموسيقى الهادئة عند التفاعل
+        document.body.addEventListener('click', function() {
+            const music = document.getElementById("bgMusic");
+            if (music.paused) {
+                music.volume = 0.2;
+                music.play();
+            }
+        }, {
+            once: true
+        });
+    </script>
+</body>
+
+</html>
